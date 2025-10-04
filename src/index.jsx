@@ -1,0 +1,23 @@
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+
+import { Provider } from 'react-redux';
+import store from './Store/index';
+import App from './components/App/App';
+
+
+import './index.module.scss';
+
+const rootElement = 
+document.getElementById('root');
+const root = 
+createRoot(rootElement);
+
+root.render(
+  <React.StrictMode>
+    <Provider store={store}>
+      <App />
+    </Provider>
+  </React.StrictMode>
+);
+
